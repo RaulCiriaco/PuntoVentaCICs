@@ -123,27 +123,6 @@ netstat -ano | findstr :3309
 - Validación de datos en servidor y cliente
 - Protección contra SQL injection
 
-## 📱 Capturas de Pantalla
-
-*Pantalla Administrador*
-![alt text](image.png)
-
-![alt text](image-1.png)
-
-![alt text](image-2.png)
-
-![alt text](image-3.png)
-
-*Pantalla Cliente*
-
-![alt text](image-4.png)
-
-![alt text](image-5.png)
-
-*Pantalla Comprobante (PDF)*
-
-![alt text](image-6.png)
-
 ## 🤝 Contribuciones
 Las contribuciones son bienvenidas. Por favor:
 1. Fork el proyecto
