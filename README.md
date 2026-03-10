@@ -75,6 +75,20 @@ $conn = new mysqli($host, $username, $password, $dbname, $port);
 
 ## 🛠️ Configuración Adicional
 
+## 🛠️ Instalación de Librerías Adicionales
+
+### FPDF para generar facturas y reportes
+
+El sistema utiliza la librería **FPDF** para generar documentos PDF (facturas, tickets, reportes). Para instalarla:
+
+1.  Descarga la última versión de FPDF desde su sitio web oficial:
+    [http://www.fpdf.org/](http://www.fpdf.org/)
+2.  Descomprime el archivo ZIP descargado.
+3.  Copia la carpeta resultante (por ejemplo, `fpdf/`) y pégala dentro de la raíz de tu proyecto (`C:\xampp\htdocs\SISCics\`).
+4.  La estructura final debe contener la carpeta `SISCics/fpdf/` con el archivo `fpdf.php` en su interior.
+
+¡Listo! El sistema podrá empezar a generar archivos PDF automáticamente.
+
 ### Solución de Problemas Comunes
 
 #### Error de conexión a MySQL
