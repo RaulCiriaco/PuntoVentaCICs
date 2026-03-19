@@ -1,2 +1,12 @@
+# Ignorar carpeta fpdf
+/fpdf/
 fpdf/
+
+# Ignorar carpeta .vscode
 .vscode/
+/.vscode/
+
+# También puedes ignorar otros archivos comunes
+__pycache__/
+*.pyc
+.env
